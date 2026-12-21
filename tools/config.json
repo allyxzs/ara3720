@@ -1,0 +1,33 @@
+{
+ "n": 3720,
+ "name": "Seasons & Solstices Cycle Planner",
+ "function": "plans cycles over season cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#84cc16",
+ "layout": "rail",
+ "port": 37200,
+ "defaults": [
+  365.0,
+  91.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  4.01,
+  368.0,
+  383.0,
+  52.57
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #84cc1650 24 24 52 24 96 #84cc1668 94 94 66 96 20Z M28 92 #84cc1648 62 70 42 92 26\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\"/></svg>"
+}
