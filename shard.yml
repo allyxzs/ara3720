@@ -1,0 +1,10 @@
+name: ara3720
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Seasons & Solstices Cycle Planner — plans cycles over season cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3720, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3720:
+    main: src/main.cr
